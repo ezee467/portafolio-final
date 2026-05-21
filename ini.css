@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    background-color: dimgrey;
+    font-family: Arial, sans-serif;
+}
+header{
+    background-color: #38bdf8;
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+    border-radius:15px;
+}
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr ; 
+      border-radius:15px;
+      list-style: none;
+}
+nav li{
+    text-align: center;
+    padding: 15px;
+    background-color: #e0e0e0;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+main{
+    background-color: aqua;
+    padding: 20px;
+      border-radius:15px;
+}
+p{
+    font-size: 20px;
+}

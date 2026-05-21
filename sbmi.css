@@ -1,0 +1,48 @@
+.contenedor{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+body{
+    background-color: dimgrey;
+}
+.titulo{
+    font-size: 55px;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #38bdf8;
+    border-radius: 15px;
+}
+.datos{
+    background-color: cornflowerblue;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+}
+.datos-importantes{
+    background-color: gold;
+    width: 350px;
+    padding: 20px;
+    border-radius: 15px;
+}
+.cualidades{
+    padding: 20px;
+    border-radius: 15px;
+    background-color: cyan;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    ;
+}
+h2{
+    font-size: 40px;
+    font-family: 'Roboto', sans-serif;
+}
+p{
+    font-size: 22px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+li{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.foto{
+    width: 150px;
+    border-radius: 10px;
+}
